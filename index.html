@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация на PK Мероприятия</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-wrapper">
+        <h1>PK Регистрация</h1>
+        <p class="subtitle">Заполните форму для участия</p>
+
+        <!-- Блок с формой -->
+        <form id="reg-form">
+            <div class="input-group">
+                <label for="reg-event">Мероприятие</label>
+                <select id="reg-event" required>
+                    <option value="" disabled selected>Выберите мероприятие</option>
+                    <option value="KING PK">KING PK</option>
+                    <option value="MINI PK">MINI PK</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="reg-id">Ваш Bigo ID</label>
+                <input type="text" id="reg-id" placeholder="Введите ваш Bigo ID" required>
+            </div>
+
+            <div class="input-group">
+                <label for="reg-agent">Bigo ID Агента</label>
+                <input type="text" id="reg-agent" placeholder="Введите ID агента" required>
+            </div>
+
+            <div class="input-group">
+                <label for="reg-date">Дата проведения</label>
+                <select id="reg-date" required>
+                    <option value="" disabled selected>Сначала выберите мероприятие</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="reg-time">Время (по МСК)</label>
+                <select id="reg-time" required>
+                    <option value="" disabled selected>Сначала выберите дату</option>
+                </select>
+            </div>
+
+            <button type="submit" id="reg-submit">Отправить заявку</button>
+        </form>
+
+        <!-- Блок успешной отправки (скрыт по умолчанию) -->
+        <div id="success-msg" style="display: none;">
+            <div class="success-icon">✅</div>
+            <h2>Успешно!</h2>
+            <p>Ваша заявка принята и отправлена в систему.</p>
+            <button onclick="location.reload()">Отправить еще одну</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
